@@ -1,0 +1,6 @@
+{
+  "name": "Let's Adventure D'Batiks",
+  "description": "Multimedia Pembelajaran Interaktif Game RPG 3D Seni Rupa SMP Kelas VII materi Mendesain Pola Ragam Hias dan Studio Eksplorasi Pola Geometris.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
